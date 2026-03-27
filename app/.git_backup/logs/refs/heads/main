@@ -1,0 +1,10 @@
+0000000000000000000000000000000000000000 bf389abe05c1b33faff44d8373a23527da5c2bae usmankhan616 <usmankhantajuddin@gmail.com> 1771927410 +0530	commit (initial): Initial commit - Infosys 6.0 project
+bf389abe05c1b33faff44d8373a23527da5c2bae bf389abe05c1b33faff44d8373a23527da5c2bae usmankhan616 <usmankhantajuddin@gmail.com> 1771927452 +0530	Branch: renamed refs/heads/main to refs/heads/main
+bf389abe05c1b33faff44d8373a23527da5c2bae d4cbd3192793a4d7191f9ab088fe8011d38cabc4 usmankhan616 <usmankhantajuddin@gmail.com> 1771927763 +0530	commit: Convert frontend from submodule to normal folder
+d4cbd3192793a4d7191f9ab088fe8011d38cabc4 81e78db4f4cc1bbf07d2b5ddba9da7e3903bbbdf usmankhan616 <usmankhantajuddin@gmail.com> 1772643305 +0530	commit: fix: resolve React linter warnings and undef variables in PetProfile
+81e78db4f4cc1bbf07d2b5ddba9da7e3903bbbdf daf6f8bfd122a906e7438b780d07952a81dbf5ec usmankhan616 <usmankhantajuddin@gmail.com> 1772707870 +0530	commit: feat: persist dummy payment and separate past vs active UI blocks
+daf6f8bfd122a906e7438b780d07952a81dbf5ec 67d3ea3e161c12768576bb67e2954c712ceb3292 usmankhan616 <usmankhantajuddin@gmail.com> 1772715924 +0530	commit: feat: parse expired appointments below today's date in history block
+67d3ea3e161c12768576bb67e2954c712ceb3292 0795c6ffdcc00a69da3d366ffa158d8cfbedde26 usmankhan616 <usmankhantajuddin@gmail.com> 1772717395 +0530	commit: feat: google meet link and meeting exact time countdowns
+0795c6ffdcc00a69da3d366ffa158d8cfbedde26 2be5131b75e65a8d644380c0f161158c55f34d4d usmankhan616 <usmankhantajuddin@gmail.com> 1772717939 +0530	commit: style: remove bracket box ui from custom cursor
+2be5131b75e65a8d644380c0f161158c55f34d4d 961b915963ab5c2011663a092fce00506cd97477 usmankhan616 <usmankhantajuddin@gmail.com> 1772718324 +0530	commit: style: remove custom cursor component completely
+961b915963ab5c2011663a092fce00506cd97477 3881154e010e7bb61c96e892809aa6f30b9f44f5 usmankhan616 <usmankhantajuddin@gmail.com> 1772732442 +0530	commit: Fix saving meeting link and add join meeting UI functionality

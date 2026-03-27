@@ -1,0 +1,1 @@
+﻿Caused by: org.hibernate.AnnotationException: Association 'com.petcare.app.model.Appointment.doctor' targets an unknown entity named 'com.petcare.app.model.User'

@@ -1,0 +1,217 @@
+git : remote: error: 
+GH013: Repository rule 
+violations found for re
+fs/heads/Tajuddinusmank
+han.        
+At line:1 char:1
++ git push -f origin 
+Tajuddinusmankhan > 
+push_log.txt 2>&1
++ ~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~
+    + CategoryInfo     
+         : NotSpecifi  
+  ed: (remote: error   
+ : ...ankhan.          
+  :String) [], Rem    
+oteException
+    + FullyQualifiedEr 
+   rorId : NativeComm  
+  andError
+ 
+remote: 
+remote: - GITHUB PUSH 
+PROTECTION        
+remote:   ΓÇöΓÇöΓÇöΓÇöΓ
+ÇöΓÇöΓÇöΓÇöΓÇöΓÇöΓÇöΓÇö
+ΓÇöΓÇöΓÇöΓÇöΓÇöΓÇöΓÇöΓÇ
+öΓÇöΓÇöΓÇöΓÇöΓÇöΓÇöΓÇöΓ
+ÇöΓÇöΓÇöΓÇöΓÇöΓÇöΓÇöΓÇö
+ΓÇöΓÇöΓÇöΓÇöΓÇöΓÇö     
+   
+remote:     Resolve 
+the following 
+violations before 
+pushing again        
+remote: 
+remote:     - Push 
+cannot contain secrets 
+       
+remote: 
+remote:             
+remote:      (?) Learn 
+how to resolve a 
+blocked push        
+remote:      https://do
+cs.github.com/code-secu
+rity/secret-scanning/wo
+rking-with-secret-scann
+ing-and-push-protection
+/working-with-push-prot
+ection-from-the-command
+-line#resolving-a-block
+ed-push        
+remote:             
+remote:             
+remote:       ΓÇöΓÇö 
+Stripe Test API Secret 
+Key ΓÇöΓÇöΓÇöΓÇöΓÇöΓÇöΓ
+ÇöΓÇöΓÇöΓÇöΓÇöΓÇöΓÇöΓÇö
+ΓÇöΓÇöΓÇöΓÇöΓÇöΓÇöΓÇöΓÇ
+öΓÇöΓÇö        
+remote:        
+locations:        
+remote:          - 
+commit: bc5df357b78c104
+3a3b2db9d702f6ac19da8b4
+90        
+remote:            
+path: app/src/main/reso
+urces/application.prope
+rties:19        
+remote:             
+remote:        (?) To 
+push, remove secret 
+from commit(s) or 
+follow this URL to 
+allow the secret.      
+  
+remote:        https://
+github.com/usmankhan616
+/infosys6.0/security/se
+cret-scanning/unblock-s
+ecret/3BX9uzW1KqdvdA5d4
+o33vPz7vmb        
+remote:             
+remote:             
+remote:       ΓÇöΓÇö 
+Google OAuth Client ID 
+ΓÇöΓÇöΓÇöΓÇöΓÇöΓÇöΓÇöΓÇ
+öΓÇöΓÇöΓÇöΓÇöΓÇöΓÇöΓÇöΓ
+ÇöΓÇöΓÇöΓÇöΓÇöΓÇöΓÇöΓÇö
+ΓÇöΓÇöΓÇöΓÇöΓÇö        
+remote:        
+locations:        
+remote:          - 
+commit: bc5df357b78c104
+3a3b2db9d702f6ac19da8b4
+90        
+remote:            
+path: app/src/main/java
+/GoogleMeetTest.java:21
+        
+remote:          - 
+commit: bc5df357b78c104
+3a3b2db9d702f6ac19da8b4
+90        
+remote:            
+path: app/src/main/reso
+urces/application.prope
+rties:14        
+remote:             
+remote:        (?) To 
+push, remove secret 
+from commit(s) or 
+follow this URL to 
+allow the secret.      
+  
+remote:        https://
+github.com/usmankhan616
+/infosys6.0/security/se
+cret-scanning/unblock-s
+ecret/3BX9v2heT98PjMTgX
+ob6ln3rdag        
+remote:             
+remote:             
+remote:       ΓÇöΓÇö 
+Google OAuth Client 
+Secret ΓÇöΓÇöΓÇöΓÇöΓÇöΓ
+ÇöΓÇöΓÇöΓÇöΓÇöΓÇöΓÇöΓÇö
+ΓÇöΓÇöΓÇöΓÇöΓÇöΓÇöΓÇöΓÇ
+öΓÇöΓÇöΓÇö        
+remote:        
+locations:        
+remote:          - 
+commit: bc5df357b78c104
+3a3b2db9d702f6ac19da8b4
+90        
+remote:            
+path: app/src/main/java
+/GoogleMeetTest.java:22
+        
+remote:          - 
+commit: bc5df357b78c104
+3a3b2db9d702f6ac19da8b4
+90        
+remote:            
+path: app/src/main/reso
+urces/application.prope
+rties:15        
+remote:             
+remote:        (?) To 
+push, remove secret 
+from commit(s) or 
+follow this URL to 
+allow the secret.      
+  
+remote:        https://
+github.com/usmankhan616
+/infosys6.0/security/se
+cret-scanning/unblock-s
+ecret/3BX9v4GyUmgNo4v9o
+JIIGiTOKea        
+remote:             
+remote:             
+remote:       ΓÇöΓÇö 
+Google OAuth Refresh 
+Token ΓÇöΓÇöΓÇöΓÇöΓÇöΓÇ
+öΓÇöΓÇöΓÇöΓÇöΓÇöΓÇöΓÇöΓ
+ÇöΓÇöΓÇöΓÇöΓÇöΓÇöΓÇöΓÇö
+ΓÇöΓÇöΓÇö        
+remote:        
+locations:        
+remote:          - 
+commit: bc5df357b78c104
+3a3b2db9d702f6ac19da8b4
+90        
+remote:            
+path: app/src/main/java
+/GoogleMeetTest.java:23
+        
+remote:          - 
+commit: bc5df357b78c104
+3a3b2db9d702f6ac19da8b4
+90        
+remote:            
+path: app/src/main/reso
+urces/application.prope
+rties:16        
+remote:             
+remote:        (?) To 
+push, remove secret 
+from commit(s) or 
+follow this URL to 
+allow the secret.      
+  
+remote:        https://
+github.com/usmankhan616
+/infosys6.0/security/se
+cret-scanning/unblock-s
+ecret/3BX9v5DtMmeYG6xM0
+J4qUfLOR58        
+remote:             
+remote: 
+remote: 
+To https://github.com/u
+smankhan616/infosys6.0
+ ! [remote rejected] 
+Tajuddinusmankhan -> 
+Tajuddinusmankhan 
+(push declined due to 
+repository rule 
+violations)
+error: failed to push 
+some refs to 'https://g
+ithub.com/usmankhan616/
+infosys6.0'
